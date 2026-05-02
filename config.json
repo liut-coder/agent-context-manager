@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "auto_checkpoint": true,
+  "checkpoint_interval": 300,
+  "log_level": "info",
+  "max_checkpoints": 10,
+  "max_log_days": 30,
+  "auto_resume": true,
+  "state_dir": ".agent-state",
+  "features": {
+    "task_tracking": true,
+    "plan_archiving": true,
+    "file_watching": true,
+    "git_integration": true
+  },
+  "hooks": {
+    "on_start": "scripts/hooks/on_start.sh",
+    "on_checkpoint": "scripts/hooks/on_checkpoint.sh",
+    "on_task_complete": "scripts/hooks/on_task_complete.sh",
+    "on_exit": "scripts/hooks/on_exit.sh"
+  }
+}
